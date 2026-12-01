@@ -1,0 +1,66 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html, body {
+	height: 100%;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+.parallax-hero {
+	min-height: 100vh;
+	background-image: url("bg1.jpg");
+	background-attachment: fixed;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	padding: 24px;
+}
+
+.parallax-hero p {
+	color: #ffffff;
+	background-color: rgba(0, 0, 0, 0.55);
+	padding: 14px 24px;
+	border-radius: 6px;
+	font-size: 1.5rem;
+}
+
+.content-black {
+	background-color: #000000;
+	color: #ffffff;
+	min-height: 60vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	padding: 60px 24px;
+	font-size: 1.4rem;
+}
+
+.parallax-bottom {
+	min-height: 100vh;
+	background-image: url("bg2.jpg");
+	background-attachment: fixed;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	padding: 24px;
+}
+
+.parallax-bottom p {
+	color: #ffffff;
+	background-color: rgba(0, 0, 0, 0.55);
+	padding: 14px 24px;
+	border-radius: 6px;
+	font-size: 1.5rem;
+}
