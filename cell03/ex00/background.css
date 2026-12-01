@@ -1,0 +1,28 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-family: Arial, Helvetica, sans-serif;
+	background-color: #ffffff;
+}
+
+#color-btn {
+	padding: 12px 24px;
+	font-size: 1rem;
+	cursor: pointer;
+	border: 1px solid #888888;
+	background-color: #f0f0f0;
+	color: #111111;
+	border-radius: 4px;
+}
+
+#color-btn:hover {
+	background-color: #e2e2e2;
+}
